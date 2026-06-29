@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Oslić sa blitvom – Mediteranski recept</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body style="margin:0; padding:0; background:#F4F0E8; font-family:'Inter', sans-serif; color:#2C2C2A;">
+
+  <div style="max-width:780px; margin:0 auto; padding:32px 20px 60px;">
+
+    <!-- Header -->
+    <div style="display:flex; gap:8px; margin-bottom:16px; flex-wrap:wrap;">
+      <span style="background:#1D9E75; color:#fff; font-size:10px; font-weight:500; letter-spacing:1.2px; padding:4px 12px; border-radius:20px; text-transform:uppercase;">Mediteranska kuhinja</span>
+      <span style="background:#E1F5EE; color:#085041; font-size:10px; font-weight:500; letter-spacing:1.2px; padding:4px 12px; border-radius:20px; text-transform:uppercase;">Ljetnji obrok</span>
+    </div>
+
+    <h1 style="font-family:'Playfair Display', Georgia, serif; font-size:42px; font-weight:700; color:#085041; margin:0 0 8px; line-height:1.15;">Oslić sa blitvom</h1>
+    <p style="font-family:'Playfair Display', Georgia, serif; font-style:italic; color:#0F6E56; font-size:17px; margin:0 0 28px; line-height:1.5;">Jednostavan mediteranski obrok koji prija i tijelu i stomaku</p>
+
+    <!-- Stats row -->
+    <div style="display:flex; gap:12px; flex-wrap:wrap; margin-bottom:32px;">
+      <div style="background:#fff; border:0.5px solid #D3D1C7; border-radius:12px; padding:14px 20px; text-align:center; min-width:80px;">
+        <div style="font-size:24px; font-weight:500; color:#1D9E75; line-height:1;">20</div>
+        <div style="font-size:11px; color:#888780; margin-top:4px;">min</div>
+      </div>
+      <div style="background:#fff; border:0.5px solid #D3D1C7; border-radius:12px; padding:14px 20px; text-align:center; min-width:80px;">
+        <div style="font-size:24px; font-weight:500; color:#1D9E75; line-height:1;">4</div>
+        <div style="font-size:11px; color:#888780; margin-top:4px;">porcije</div>
+      </div>
+      <div style="background:#fff; border:0.5px solid #D3D1C7; border-radius:12px; padding:14px 20px; text-align:center; min-width:80px;">
+        <div style="font-size:24px; font-weight:500; color:#1D9E75; line-height:1;">~320</div>
+        <div style="font-size:11px; color:#888780; margin-top:4px;">kcal</div>
+      </div>
+      <div style="background:#fff; border:0.5px solid #D3D1C7; border-radius:12px; padding:14px 20px; text-align:center; min-width:80px;">
+        <div style="font-family:'Playfair Display', serif; font-size:18px; color:#1D9E75; line-height:1.4;">★★★</div>
+        <div style="font-size:11px; color:#888780; margin-top:4px;">lako</div>
+      </div>
+    </div>
+
+    <!-- Tabs -->
+    <div style="display:flex; gap:8px; margin-bottom:24px; flex-wrap:wrap;">
+      <button id="tab-btn-s" onclick="switchTab('s')" style="padding:8px 20px; border-radius:20px; border:0.5px solid #1D9E75; background:#1D9E75; color:#fff; font-size:13px; font-family:'Inter',sans-serif; cursor:pointer; transition:all 0.15s;">Sastojci</button>
+      <button id="tab-btn-p" onclick="switchTab('p')" style="padding:8px 20px; border-radius:20px; border:0.5px solid #D3D1C7; background:#fff; color:#5F5E5A; font-size:13px; font-family:'Inter',sans-serif; cursor:pointer; transition:all 0.15s;">Priprema</button>
+      <button id="tab-btn-n" onclick="switchTab('n')" style="padding:8px 20px; border-radius:20px; border:0.5px solid #D3D1C7; background:#fff; color:#5F5E5A; font-size:13px; font-family:'Inter',sans-serif; cursor:pointer; transition:all 0.15s;">Nutritivne vrijednosti</button>
+    </div>
+
+    <!-- TAB: Sastojci -->
+    <div id="tab-s">
+      <div style="display:flex; flex-wrap:wrap; gap:10px; margin-bottom:20px;">
+        <span style="background:#E1F5EE; color:#085041; border-radius:20px; padding:7px 16px; font-size:13px; font-weight:500;">🐟 800g fileta oslića</span>
+        <span style="background:#E1F5EE; color:#085041; border-radius:20px; padding:7px 16px; font-size:13px; font-weight:500;">🥬 1kg blitve</span>
+        <span style="background:#E1F5EE; color:#085041; border-radius:20px; padding:7px 16px; font-size:13px; font-weight:500;">🥔 500g krompira</span>
+        <span style="background:#E1F5EE; color:#085041; border-radius:20px; padding:7px 16px; font-size:13px; font-weight:500;">🫒 maslinovo ulje</span>
+        <span style="background:#E1F5EE; color:#085041; border-radius:20px; padding:7px 16px; font-size:13px; font-weight:500;">🧄 4 čena bijelog luka</span>
+        <span style="background:#E1F5EE; color:#085041; border-radius:20px; padding:7px 16px; font-size:13px; font-weight:500;">🍋 sok od ½ limuna</span>
+        <span style="background:#E1F5EE; color:#085041; border-radius:20px; padding:7px 16px; font-size:13px; font-weight:500;">🌿 svježi peršun</span>
+        <span style="background:#E1F5EE; color:#085041; border-radius:20px; padding:7px 16px; font-size:13px; font-weight:500;">🧂 so i biber</span>
+      </div>
+      <div style="background:#fff; border:0.5px solid #D3D1C7; border-radius:12px; padding:20px 24px; border-left:4px solid #1D9E75;">
+        <p style="margin:0; font-size:14px; color:#5F5E5A; line-height:1.7;">Oslić je riba blagog ukusa bogata proteinima i sa malo masti — savršena za uravnoteženu ishranu. Blitva je jedna od nutritivno najvrijednijih zelenih biljaka, bogata vitaminima A, C i K, te magnezijumom, kalijumom i gvožđem.</p>
+      </div>
+    </div>
+
+    <!-- TAB: Priprema -->
+    <div id="tab-p" style="display:none;">
+      <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:16px;">
+        <div style="display:flex; gap:6px;" id="dots"></div>
+        <div style="display:flex; align-items:center; gap:12px;">
+          <button onclick="prevStep()" style="width:34px; height:34px; border-radius:50%; border:0.5px solid #D3D1C7; background:#fff; cursor:pointer; font-size:16px; display:flex; align-items:center; justify-content:center;" aria-label="Prethodni korak">←</button>
+          <span style="font-size:13px; color:#888780;" id="step-counter">1 / 5</span>
+          <button onclick="nextStep()" style="width:34px; height:34px; border-radius:50%; border:0.5px solid #D3D1C7; background:#fff; cursor:pointer; font-size:16px; display:flex; align-items:center; justify-content:center;" aria-label="Sljedeći korak">→</button>
+        </div>
+      </div>
+
+      <div style="background:#fff; border:0.5px solid #D3D1C7; border-radius:12px; padding:24px; min-height:120px;">
+        <div style="display:flex; gap:16px; align-items:flex-start;">
+          <div id="step-num" style="width:32px; height:32px; border-radius:50%; background:#1D9E75; color:#fff; font-size:14px; font-weight:500; display:flex; align-items:center; justify-content:center; flex-shrink:0;">1</div>
+          <div>
+            <div id="step-title" style="font-weight:500; font-size:16px; color:#2C2C2A; margin-bottom:8px;">Krompir</div>
+            <div id="step-text" style="font-size:14px; color:#5F5E5A; line-height:1.7;">Oljuštiti krompir, isjeći na krupnije komade i kuvati u blago posoljenoj vodi dok ne omekša.</div>
+          </div>
+        </div>
+      </div>
+
+      <div style="display:flex; gap:8px; margin-top:14px; flex-wrap:wrap;" id="step-tags"></div>
+    </div>
+
+    <!-- TAB: Nutritivne vrijednosti -->
+    <div id="tab-n" style="display:none;">
+      <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(130px, 1fr)); gap:12px; margin-bottom:20px;">
+        <div style="background:#fff; border:0.5px solid #D3D1C7; border-radius:12px; padding:16px; text-align:center;">
+          <div style="font-size:26px; font-weight:500; color:#1D9E75;">~320</div>
+          <div style="font-size:12px; color:#888780; margin-top:4px;">kcal / porcija</div>
+        </div>
+        <div style="background:#fff; border:0.5px solid #D3D1C7; border-radius:12px; padding:16px; text-align:center;">
+          <div style="font-size:26px; font-weight:500; color:#1D9E75;">38g</div>
+          <div style="font-size:12px; color:#888780; margin-top:4px;">proteini</div>
+        </div>
+        <div style="background:#fff; border:0.5px solid #D3D1C7; border-radius:12px; padding:16px; text-align:center;">
+          <div style="font-size:26px; font-weight:500; color:#1D9E75;">8g</div>
+          <div style="font-size:12px; color:#888780; margin-top:4px;">masti</div>
+        </div>
+        <div style="background:#fff; border:0.5px solid #D3D1C7; border-radius:12px; padding:16px; text-align:center;">
+          <div style="font-size:26px; font-weight:500; color:#1D9E75;">22g</div>
+          <div style="font-size:12px; color:#888780; margin-top:4px;">ugljikohidrati</div>
+        </div>
+      </div>
+
+      <div style="background:#fff; border:0.5px solid #D3D1C7; border-radius:12px; padding:20px 24px;">
+        <div style="font-size:13px; font-weight:500; color:#2C2C2A; margin-bottom:16px;">Vitamini i minerali</div>
+        <div style="display:flex; flex-direction:column; gap:12px;">
+          <div>
+            <div style="display:flex; justify-content:space-between; font-size:13px; color:#5F5E5A; margin-bottom:6px;"><span>Vitamin A</span><span style="color:#1D9E75; font-weight:500;">visoko</span></div>
+            <div style="height:6px; border-radius:3px; background:#E1F5EE; overflow:hidden;"><div style="width:82%; height:100%; border-radius:3px; background:#1D9E75;"></div></div>
+          </div>
+          <div>
+            <div style="display:flex; justify-content:space-between; font-size:13px; color:#5F5E5A; margin-bottom:6px;"><span>Vitamin C</span><span style="color:#1D9E75; font-weight:500;">visoko</span></div>
+            <div style="height:6px; border-radius:3px; background:#E1F5EE; overflow:hidden;"><div style="width:75%; height:100%; border-radius:3px; background:#1D9E75;"></div></div>
+          </div>
+          <div>
+            <div style="display:flex; justify-content:space-between; font-size:13px; color:#5F5E5A; margin-bottom:6px;"><span>Vitamin K</span><span style="color:#1D9E75; font-weight:500;">visoko</span></div>
+            <div style="height:6px; border-radius:3px; background:#E1F5EE; overflow:hidden;"><div style="width:90%; height:100%; border-radius:3px; background:#1D9E75;"></div></div>
+          </div>
+          <div>
+            <div style="display:flex; justify-content:space-between; font-size:13px; color:#5F5E5A; margin-bottom:6px;"><span>Magnezijum</span><span style="color:#1D9E75; font-weight:500;">srednje</span></div>
+            <div style="height:6px; border-radius:3px; background:#E1F5EE; overflow:hidden;"><div style="width:55%; height:100%; border-radius:3px; background:#1D9E75;"></div></div>
+          </div>
+          <div>
+            <div style="display:flex; justify-content:space-between; font-size:13px; color:#5F5E5A; margin-bottom:6px;"><span>Kalijum</span><span style="color:#1D9E75; font-weight:500;">srednje</span></div>
+            <div style="height:6px; border-radius:3px; background:#E1F5EE; overflow:hidden;"><div style="width:60%; height:100%; border-radius:3px; background:#1D9E75;"></div></div>
+          </div>
+          <div>
+            <div style="display:flex; justify-content:space-between; font-size:13px; color:#5F5E5A; margin-bottom:6px;"><span>Gvožđe</span><span style="color:#1D9E75; font-weight:500;">srednje</span></div>
+            <div style="height:6px; border-radius:3px; background:#E1F5EE; overflow:hidden;"><div style="width:48%; height:100%; border-radius:3px; background:#1D9E75;"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <div style="margin-top:32px; padding-top:20px; border-top:0.5px solid #D3D1C7; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:12px;">
+      <span style="font-size:12px; color:#888780;">vijesti.me — Kuhinja i kuća</span>
+      <span style="font-size:12px; color:#888780;">© 2026 Vijesti</span>
+    </div>
+
+  </div>
+
+  <script>
+    const steps = [
+      { title: "Krompir", text: "Oljuštiti krompir, isjeći na krupnije komade i kuvati u blago posoljenoj vodi dok ne omekša.", tags: ["~15 min kuvanja"] },
+      { title: "Blitva", text: "Blitvu dobro oprati, odstraniti tvrđe dijelove stabljike i dodati je krompiru nekoliko minuta prije kraja kuvanja.", tags: ["dodati 4 min pred kraj"] },
+      { title: "Procijediti", text: "Nakon što omekšaju, procijediti krompir i blitvu te ostaviti sa strane da se ocijede.", tags: [] },
+      { title: "Oslić", text: "Oslić posoliti, pobiberiti i peći na grilu, tiganju ili u rerni desetak minuta sa svake strane, zavisno od debljine fileta.", tags: ["~10 min sa svake strane", "gril ili tiganj"] },
+      { title: "Bijeli luk i serviranje", text: "Zagrijati maslinovo ulje, propržiti sitno sjeckani bijeli luk. Dodati krompir i blitvu, promiješati. Servirati ribu uz povrće i pokapati limunovim sokom i peršunom.", tags: ["svježi peršun po želji", "limunov sok na kraju"] }
+    ];
+    let current = 0;
+
+    function renderDots() {
+      const d = document.getElementById('dots');
+      d.innerHTML = steps.map((_, i) =>
+        '<div onclick="goStep(' + i + ')" style="width:8px; height:8px; border-radius:50%; background:' + (i === current ? '#1D9E75' : '#D3D1C7') + '; cursor:pointer; transition:background 0.2s; transform:scale(' + (i === current ? '1.3' : '1') + ');"></div>'
+      ).join('');
+    }
+
+    function renderStep() {
+      document.getElementById('step-num').textContent = current + 1;
+      document.getElementById('step-counter').textContent = (current + 1) + ' / ' + steps.length;
+      document.getElementById('step-title').textContent = steps[current].title;
+      document.getElementById('step-text').textContent = steps[current].text;
+      const t = document.getElementById('step-tags');
+      t.innerHTML = steps[current].tags.map(tag =>
+        '<span style="background:#E1F5EE; color:#085041; border-radius:20px; padding:4px 12px; font-size:11px; font-weight:500; text-transform:uppercase; letter-spacing:0.5px;">' + tag + '</span>'
+      ).join('');
+      renderDots();
+    }
+
+    function nextStep() { current = (current + 1) % steps.length; renderStep(); }
+    function prevStep() { current = (current - 1 + steps.length) % steps.length; renderStep(); }
+    function goStep(i) { current = i; renderStep(); }
+
+    function switchTab(name) {
+      ['s', 'p', 'n'].forEach(t => {
+        document.getElementById('tab-' + t).style.display = 'none';
+        const btn = document.getElementById('tab-btn-' + t);
+        btn.style.background = '#fff';
+        btn.style.color = '#5F5E5A';
+        btn.style.borderColor = '#D3D1C7';
+      });
+      document.getElementById('tab-' + name).style.display = 'block';
+      const active = document.getElementById('tab-btn-' + name);
+      active.style.background = '#1D9E75';
+      active.style.color = '#fff';
+      active.style.borderColor = '#1D9E75';
+    }
+
+    renderDots();
+
+    // Šalje visinu sadržaja roditeljskom prozoru za auto-resize iframea
+    function sendHeight() {
+      var h = document.body.scrollHeight;
+      window.parent.postMessage({ type: 'resize', height: h }, '*');
+    }
+    window.addEventListener('load', sendHeight);
+    window.addEventListener('resize', sendHeight);
+    // Šalje nakon promjene taba jer se visina mjenja
+    document.querySelectorAll('button').forEach(function(btn) {
+      btn.addEventListener('click', function() { setTimeout(sendHeight, 50); });
+    });
+  </script>
+</body>
+</html>
